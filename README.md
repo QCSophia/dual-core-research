@@ -1,6 +1,6 @@
 # Dual-Core Research Architecture
 
-**Version:** 0.1.0 · **Status:** Initial operating standard
+**Version:** 0.1.1 · **Status:** Initial operating standard
 
 ## Purpose
 This repository defines the shared operating contract between Codex and DSH.
