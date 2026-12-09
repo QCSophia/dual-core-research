@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.0 — 2026-12-09
+- Added Tool Invocation Reliability Protocol for Codex and DSH.
+- Added NUL-byte and argument preflight, language-specific escaping, structured invocation, command decomposition, failure-layer classification, idempotency-aware retry and write safeguards.
+- Linked the new protocol from AGENTS.md, README.md and the Codex Skill.
+- No scientific role boundaries or research acceptance criteria changed.
+
 ## 0.1.1 — 2026-12-09
 - Fixed protocol and template path resolution for skills installed through a Windows junction or symbolic link.
 - Added explicit repository-root discovery, resource existence checks, and absolute-path reads.
